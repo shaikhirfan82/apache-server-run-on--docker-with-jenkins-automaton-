@@ -11,7 +11,7 @@ pipeline {
 
     stage('Run Container') {
       steps {
-        sh 'docker run -d -p 8080:80 my-apache'
+        sh 'docker run -d -p 9000:80 my-apache'
       }
     }
 
